@@ -1,2 +1,2 @@
-# Multi-Area-OSPF-
-Configuring and administrating a Multi-Area OSPF envoirment.
+# Multi-Area-OSPF
+Configuring and administering a Multi-Area OSPF environment.
